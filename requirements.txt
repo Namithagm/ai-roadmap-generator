@@ -1,0 +1,22 @@
+# AI Learning Roadmap Generator - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core UI ──────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── AI Providers ─────────────────────────────────────────────────────────────
+openai>=1.30.0
+google-generativeai>=0.7.0
+groq>=0.9.0
+
+# ── LangChain (optional orchestration layer) ─────────────────────────────────
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-google-genai>=1.0.0
+
+# ── Export & File utilities ───────────────────────────────────────────────────
+fpdf2>=2.7.9
+python-dotenv>=1.0.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+requests>=2.31.0
